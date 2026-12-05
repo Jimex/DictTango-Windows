@@ -1,3 +1,24 @@
+# v1.8.0 Portable
+
+### **English**
+
+1. Added support for the new ODIX format.
+2. Added Hunspell spell checking.
+3. Improved the user interface.
+
+
+### 简体中文
+1. 支持新的格式ODIX
+2. 加入Hunspell拼写检查
+3. 优化界面
+   
+### **繁體中文**
+
+1. 支援新的 ODIX 格式。
+2. 新增 Hunspell 拼字檢查功能。
+3. 優化使用者介面。
+
+
 # v1.7.6 Portable
 
 ### English
